@@ -30,6 +30,32 @@ yarn-error.*
 .DS_Store
 *.pem
 
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Windows cache and temp files
+AppData/
+**/AppData/**
+%APPDATA%/
+%LOCALAPPDATA%/
+%TEMP%/
+*.tmp
+*.temp
+
+# Browser cache files
+**/cache2/**
+**/IndexedDB/**
+**/logs/**
+
 # local env files
 .env*.local
 
